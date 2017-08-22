@@ -8,7 +8,7 @@ const TagsManagementButton = () => {
   const navigate = useNavigate()
 
   return (
-    <GlassButton onClick={() => navigate("/tags")}>
+    <GlassButton onClick={() => navigate("/tags")} label="Manage tags" aria-label="Manage tags" role="menuitem">
       <TiTags />
     </GlassButton>
   );
