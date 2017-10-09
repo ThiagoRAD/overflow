@@ -7,8 +7,8 @@ const EditModeButton = () => {
   const {editMode, toggleEditMode} = useEditStore();
 
   return (
-    <GlassButton>
-      <BiEdit className={'editMode' + (editMode ? ' edit-active' : '')} onClick={toggleEditMode} />
+    <GlassButton onClick={toggleEditMode} label={editMode ? 'Done editing' : 'Edit tasks'} aria-label={editMode ? 'Done editing' : 'Edit tasks'} role="menuitem">
+      <BiEdit className={'editMode' + (editMode ? ' edit-active' : '')} />
     </GlassButton>
   );
 };
