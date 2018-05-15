@@ -1,5 +1,7 @@
 import CreateTaskButton from '../components/CreateTaskButton';
+import CreateTodoButton from '../components/CreateTodoButton';
 import TaskList from './TaskList';
+import TodoList from './TodoList';
 import Header from '../components/Header';
 import EditModeButton from '../components/EditModeButton'
 import useEditStore from './store/useEditStore'
@@ -22,7 +24,9 @@ const NextTasks = () => {
         <EditModeButton />
         <TagsManagementButton />
         <CreateTaskButton />
+        <CreateTodoButton />
       </Header>
+      <TodoList />
       <TaskList />
     </div>
   );
