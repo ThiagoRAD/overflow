@@ -8,7 +8,7 @@ const CreateTaskButton = () => {
   const navigate = useNavigate()
 
   return (
-    <GlassButton onClick={() => navigate("/create-task")}>
+    <GlassButton onClick={() => navigate("/create-task")} label="Create task" aria-label="Create task" role="menuitem">
       <BiPlus />
     </GlassButton>
   );
