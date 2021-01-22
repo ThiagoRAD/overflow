@@ -7,7 +7,7 @@ const ArchiveButton = () => {
   const navigate = useNavigate()
 
   return (
-    <GlassButton onClick={() => navigate("/archive")}>
+    <GlassButton onClick={() => navigate("/archive")} label="Archive" aria-label="Archive" role="menuitem">
       <BiArchive />
     </GlassButton>
   );
