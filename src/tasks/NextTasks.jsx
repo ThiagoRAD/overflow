@@ -24,7 +24,6 @@ const NextTasks = () => {
         <EditModeButton />
         <TagsManagementButton />
         <CreateTaskButton />
-        <CreateTodoButton />
       </Header>
       <TodoList />
       <TaskList />
