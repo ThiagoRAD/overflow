@@ -7,9 +7,9 @@ const CreateTodoButton = () => {
   const navigate = useNavigate()
 
   return (
-    <GlassButton onClick={() => navigate("/create-todo")} label="Create todo" aria-label="Create todo" role="menuitem">
+    <div onClick={() => navigate("/create-todo")}>
       <BiBookmarkPlus />
-    </GlassButton>
+    </div>
   );
 };
 
