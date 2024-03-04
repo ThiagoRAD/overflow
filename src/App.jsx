@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router-dom';
 import NextTasks from './tasks/NextTasks'
 import CreateTask from './tasks/CreateTask'
+import CreateTodo from './tasks/CreateTodo'
 import SelectedTask from './tasks/SelectedTask'
 import { useTimer } from './tasks/useTimer'
 import { useEffect } from 'react'
@@ -23,11 +24,13 @@ const App = () => {
       <Routes>
         <Route path='/' element={<NextTasks />} />
         <Route path='/create-task' element={<CreateTask />} />
+        <Route path='/create-todo' element={<CreateTodo />} />
         <Route path='/archive' element={<Archive />} />
         <Route path='/create-task/:id' element={<CreateTask />} />
         <Route path='/task/:id' element={<SelectedTask />} />
         <Route path='/task/:id' element={<SelectedTask />} />
         <Route path='/tags' element={<TagsManagement />} />
+
       </Routes>
     </div>
   );
